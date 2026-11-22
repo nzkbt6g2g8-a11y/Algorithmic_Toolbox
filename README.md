@@ -1,6 +1,6 @@
 # Algorithmic Toolbox
 
-Course materials and solutions for the Algorithmic Toolbox course (TU Delft / Coursera).
+Course materials and solutions for the Algorithmic Toolbox course (UC San Diego / Coursera).
 
 ## Structure
 
