@@ -1,0 +1,44 @@
+type: edu
+custom_name: Maximum Number of Prizes
+files:
+  - name: logo.png
+    visible: false
+    is_binary: true
+    learner_created: false
+  - name: maximum_number_of_prizes.py
+    visible: true
+    placeholders:
+      - offset: 85
+        length: 294
+        placeholder_text: "# TODO: write your code here"
+        initial_state:
+          length: 28
+          offset: 85
+        initialized_from_dependency: false
+        encrypted_possible_answer: aMB/xLSJ779owRNJqdSOjc+O88cWtuv1dwvb/toxPTQxIpZCv035OqX4zsYPtmqxJGxkqKXQ+er6iHzGZeBz0Eje5OJUd8sTQ3EBVBafEuPbzX7nnpk5QA0wWPb6eUaWZJfbbUACC4KgP43dDninjQ==
+        selected: true
+        status: Solved
+    learner_created: false
+  - name: tests/maximum_number_of_prizes_unit_tests.py
+    visible: true
+    placeholders:
+      - offset: 259
+        length: 6
+        placeholder_text: None
+        initial_state:
+          length: 4
+          offset: 259
+        initialized_from_dependency: false
+        encrypted_possible_answer: 0xBW5T5+6LnVGpRt6m0CAA==
+        selected: false
+        status: Solved
+    learner_created: false
+  - name: tests/tests.py
+    visible: false
+    learner_created: false
+feedback_link: https://www.coursera.org/learn/algorithmic-toolbox/programming/kAiGl/programming-assignment-3-greedy-algorithms/discussions
+status: Solved
+feedback:
+  message: Congratulations!
+  time: "Wed, 11 Nov 2026 13:24:26 UTC"
+record: -1

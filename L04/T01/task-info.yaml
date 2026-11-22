@@ -1,0 +1,44 @@
+type: edu
+custom_name: Money Change
+files:
+  - name: logo.png
+    visible: false
+    is_binary: true
+    learner_created: false
+  - name: money_change.py
+    visible: true
+    placeholders:
+      - offset: 62
+        length: 128
+        placeholder_text: "# TODO: write your code here"
+        initial_state:
+          length: 28
+          offset: 62
+        initialized_from_dependency: false
+        encrypted_possible_answer: MoWf36iYxmF56VTn4/ELC9wfVJEndkfieJmnT10kDrTSVREPx4zxrnIftF3FvtgX5bpANIc21AMGf8KKAJPC1Q==
+        selected: true
+        status: Solved
+    learner_created: false
+  - name: tests/money_change_unit_tests.py
+    visible: true
+    placeholders:
+      - offset: 243
+        length: 6
+        placeholder_text: None
+        initial_state:
+          length: 4
+          offset: 243
+        initialized_from_dependency: false
+        encrypted_possible_answer: lC/7tQgK173jUIQ2CUGYwA==
+        selected: true
+        status: Solved
+    learner_created: false
+  - name: tests/tests.py
+    visible: false
+    learner_created: false
+feedback_link: https://www.coursera.org/learn/algorithmic-toolbox/programming/kAiGl/programming-assignment-3-greedy-algorithms/discussions
+status: Solved
+feedback:
+  message: Congratulations!
+  time: "Wed, 11 Nov 2026 13:15:37 UTC"
+record: -1
