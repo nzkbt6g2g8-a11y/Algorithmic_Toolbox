@@ -1,0 +1,65 @@
+type: edu
+custom_name: Organizing a Lottery
+files:
+  - name: logo.png
+    visible: false
+    is_binary: true
+    learner_created: false
+  - name: organizing_lottery.py
+    visible: true
+    placeholders:
+      - offset: 402
+        length: 449
+        placeholder_text: "# TODO: write your code here"
+        initial_state:
+          length: 28
+          offset: 406
+        initialized_from_dependency: false
+        encrypted_possible_answer: V8GQRKnNLKBbgiBebGqLwND5qQTdY1PbJwpdZXaG8UbaTUM7Ibht8RHw++g/lYn6pSW6ih8d089Xjck/OFjbDfKmBvqlURngSxr3acfXWv8SAHAOAwi6+bPc7NV/Unig159wKYkM9VcOR1pZiih2qzhJzhzrEiB5Hlx/flGjczmJ6oNi1Mt1RcjgrktEcNXit11DETNBb+tndU3sdO3zhZEHOOOxt0CyVeN2aNqjb69L7HlYW11kmomN5eNRp9Hb7QqkJsGSeJDf12uWqpje8ILJbCrQh2/vd1li40GlcjGz+TicqNyh1eU248VHMeVBuzq8CT1EhgevfoE7xa2cf/rMLl/lWCdoYJxILEznOuorv6X74KRzX/GAN2CJes+Zzw1HwnNyd+WNx1Nycpt0fg==
+        selected: true
+        status: Solved
+    learner_created: false
+  - name: tests/organizing_lottery_unit_tests.py
+    visible: true
+    placeholders:
+      - offset: 301
+        length: 34
+        placeholder_text: None
+        initial_state:
+          length: 4
+          offset: 301
+        initialized_from_dependency: false
+        encrypted_possible_answer: Xlb0uJdEkarO8NslTVlDPF1nHKG8oS9oHUx/uoiRkkE=
+        selected: true
+        status: Solved
+      - offset: 537
+        length: 437
+        placeholder_text: "# TODO: add small test cases with different segment overlaps"
+        initial_state:
+          length: 60
+          offset: 507
+        initialized_from_dependency: false
+        encrypted_possible_answer: 5b2xZ7zjRBCGkcHXFsPQOVVm5Ge9A5h8az90NI1QkwOxClVTj4lDQktGFFu6q766cFnqp5loDa+DW3Ryon1iRshXU6b4RMQeYxt2gidY1z4UcSzpqed9vhF0c1t51+hNSonGnXadLv/qMoU+dJjL3WFWfn/u9NSZarXDeHpctXhQoNSWisZza3vmEKGUqG2kPe7cBh3i6IRlkzZQlw3W0po3bexx/6QTlgUyU4NTQQxpHELVvZLeS0dp31i4tIvK4N7JludMOBNwcv8QWXfaAE2KKdXFXOiMhAb/Pe5QT/7XLxKcE9w20MHYeNvU2nkAV+1w8f5PfWMp6ksRDZF/BcXCuk/NTHhNq+dv6Vx2rrRzDZtmlQ+tL4F+NK1XDsq6
+        selected: true
+        status: Solved
+      - offset: 1010
+        length: 262
+        placeholder_text: "# TODO: add larger test cases with many segments and query\
+      \ points"
+        initial_state:
+          length: 65
+          offset: 603
+        initialized_from_dependency: false
+        encrypted_possible_answer: 5b2xZ7zjRBCGkcHXFsPQOVVm5Ge9A5h8az90NI1QkwOxClVTj4lDQktGFFu6q766cFnqp5loDa+DW3Ryon1iRshXU6b4RMQeYxt2gidY1z4UcSzpqed9vhF0c1t51+hNSonGnXadLv/qMoU+dJjL3WFWfn/u9NSZarXDeHpctXhQoNSWisZza3vmEKGUqG2kPe7cBh3i6IRlkzZQlw3W0po3bexx/6QTlgUyU4NTQQxpHELVvZLeS0dp31i4tIvK4N7JludMOBNwcv8QWXfaAE2KKdXFXOiMhAb/Pe5QT/7XLxKcE9w20MHYeNvU2nkAV+1w8f5PfWMp6ksRDZF/BcXCuk/NTHhNq+dv6Vx2rrRzDZtmlQ+tL4F+NK1XDsq6
+        selected: true
+        status: Solved
+    learner_created: false
+  - name: tests/tests.py
+    visible: false
+    learner_created: false
+feedback_link: https://www.coursera.org/learn/algorithmic-toolbox/programming/w9YDz/programming-assignment-4-divide-and-conquer/discussions
+status: Solved
+feedback:
+  message: Congratulations!
+  time: "Thu, 12 Nov 2026 11:52:39 UTC"
+record: -1

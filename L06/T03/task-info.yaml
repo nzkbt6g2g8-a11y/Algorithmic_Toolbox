@@ -1,0 +1,44 @@
+type: edu
+custom_name: Edit Distance
+files:
+  - name: edit_distance.py
+    visible: true
+    placeholders:
+      - offset: 52
+        length: 554
+        placeholder_text: "# TODO: write your code here"
+        initial_state:
+          length: 28
+          offset: 52
+        initialized_from_dependency: false
+        encrypted_possible_answer: KYTbn5cBpimnIKp3r+3Be0x1aX0zzXEOW2XJufec6B5XtyVeqN3pstkRL++94wBrWNXA0NK4+7xhX+vXIOkaJFre9YiH6DbNwTdSonGnxDGF2PA+sKVTJhtzwvgJYg0d+0nMgCUiDqzMpvjSdRqyXIyHa0m8LBLXBBYMiLu4zO3rljC/rf6zKuC/7kLquZZHQrLAME8oSimynkzEbe4Kg9dl4Baj/Gs+GzuGeRO2Lv9GmCKXRwI4hN1TcUJ4OV3aV/Zhl81fTu82cgz1mbOdmYrY2rigQQ0AGRq506YNb7aHlwkbtcb4556ba/IObUvxfgbxTwbQM4L9K6sY0hz/cyjZ3woF6sCZ2jR59ODQxDlRj5Wv1PvlFfZtUdNFvwMj0mGGGaBInRJsbTNr4IvdguXJBnKXU3Tt2RM+Zbr/pRU3HDgVwK9M7jEvpPejuRNLLRbnMFdKnZ9zpSEInhtJ5wRGeZBKrgRy3qpH1Yw/JdOv8OfJs71NqweszZZoLMUHC2DO82YGex+YeKktZkT7g6a1toqodGK9XwWbiYoT4cbtAwdlwKZoPCl0bGGb2Z/x
+        selected: false
+        status: Solved
+    learner_created: false
+  - name: tests/edit_distance_unit_tests.py
+    visible: true
+    placeholders:
+      - offset: 420
+        length: 24
+        placeholder_text: None
+        initial_state:
+          length: 4
+          offset: 420
+        initialized_from_dependency: false
+        encrypted_possible_answer: qPj+q+7hnPPA5v1Ll+Mz6AxkQXR1iR6W+7G2nSL0BPE=
+        selected: true
+        status: Solved
+    learner_created: false
+  - name: logo.png
+    visible: false
+    is_binary: true
+    learner_created: false
+  - name: tests/tests.py
+    visible: false
+    learner_created: false
+feedback_link: https://www.coursera.org/learn/algorithmic-toolbox/programming/ekN4T/programming-assignment-5-dynamic-programming-1/discussions
+status: Solved
+feedback:
+  message: Congratulations!
+  time: "Thu, 12 Nov 2026 11:56:16 UTC"
+record: -1

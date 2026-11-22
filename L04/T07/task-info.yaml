@@ -1,0 +1,44 @@
+type: edu
+custom_name: Maximum Salary
+files:
+  - name: logo.png
+    visible: false
+    is_binary: true
+    learner_created: false
+  - name: maximum_salary.py
+    visible: true
+    placeholders:
+      - offset: 320
+        length: 274
+        placeholder_text: "# TODO: write your code here"
+        initial_state:
+          length: 28
+          offset: 287
+        initialized_from_dependency: false
+        encrypted_possible_answer: Arh3l9xPR33N2xnbhmxwAUX3YrLdYHFqu4KpMXiRLOdNs99ZkfbLx0tX+ip8HZaJHXzaCa+txPhuat0Bv86bhF7yTbzYtemIrcRmwK10kCTnPxkMyHTSazG7Mi2FfDjBGCz2ozvTVRWvhkshh8HmrTaHxVqM0RLBRVEJYodiwN3lctD24+APDmw2CKSAHKUWLjejLfFBmKDDX3fbCEkIW/iIEIwtfmYAe3FwjG3k/pkdp5btYMRu/kM8E1qfYyXv1o2U/ycoHBSz2g2ghCllNvcUJ8pI8wiUOOHCKF1BYArOaX0+D0aI6vY17mIo2zpOLcBPQGnLK/3lo6qpp7kjx1V3KJ21Ih8xB0ofsdwWj2LXjcA0OrXYtpooalLVinmFbAizacmU2exZwKLlozPZ8RJA1JIjf7CCcXhqPS7fe8k=
+        selected: true
+        status: Solved
+    learner_created: false
+  - name: tests/maximum_salary_unit_tests.py
+    visible: true
+    placeholders:
+      - offset: 309
+        length: 7
+        placeholder_text: None
+        initial_state:
+          length: 4
+          offset: 309
+        initialized_from_dependency: false
+        encrypted_possible_answer: v6Qx42Q/R+f4PxqZiETq6w==
+        selected: true
+        status: Solved
+    learner_created: false
+  - name: tests/tests.py
+    visible: false
+    learner_created: false
+feedback_link: https://www.coursera.org/learn/algorithmic-toolbox/programming/kAiGl/programming-assignment-3-greedy-algorithms/discussions
+status: Solved
+feedback:
+  message: Congratulations!
+  time: "Wed, 11 Nov 2026 13:27:52 UTC"
+record: -1

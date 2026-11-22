@@ -1,0 +1,44 @@
+type: edu
+custom_name: Money Change Again
+files:
+  - name: logo.png
+    visible: false
+    is_binary: true
+    learner_created: false
+  - name: money_change_again.py
+    visible: true
+    placeholders:
+      - offset: 353
+        length: 209
+        placeholder_text: "# TODO: write your code here"
+        initial_state:
+          length: 28
+          offset: 353
+        initialized_from_dependency: false
+        encrypted_possible_answer: jlMXLDC7nzsElYiIqkIYjmkOvvjAi+MgypV/sk+BHWF4/5S6wvi63umimbxmyIUAyqlrH9r1HCt0GQ3MxNDUX3JoEp2LdxXAZGb2EciEUSUPdsQeFl1y52us7aMgfbGHpoHk4W+QVX4Fig/AXnoF9OUglP7QBLBjXuWFBUiHv/3vJe8nZj4XbCqnNjNHspd1E6qlPlB7UhADyp5SiP0LYvZChbwz1P6BLnGQLJnJfb1f4x+BKshmYp6l3z0oPw2siZ/Q+yPezTivhECXcHSfIyZaEpoWq32yx1g3nHJBrkkio6/O74osntxAMLgYxDcgONtkXuQ+oCYVX1QVsitPhvaliDQthFR6nc97jFCi8oM=
+        selected: false
+        status: Solved
+    learner_created: false
+  - name: tests/money_change_again_unit_tests.py
+    visible: true
+    placeholders:
+      - offset: 374
+        length: 7
+        placeholder_text: None
+        initial_state:
+          length: 4
+          offset: 374
+        initialized_from_dependency: false
+        encrypted_possible_answer: Bw6YSgnSotglwkP7H1NrxA==
+        selected: true
+        status: Solved
+    learner_created: false
+  - name: tests/tests.py
+    visible: false
+    learner_created: false
+feedback_link: https://www.coursera.org/learn/algorithmic-toolbox/programming/ekN4T/programming-assignment-5-dynamic-programming-1/discussions
+status: Solved
+feedback:
+  message: Congratulations!
+  time: "Thu, 12 Nov 2026 11:53:48 UTC"
+record: -1

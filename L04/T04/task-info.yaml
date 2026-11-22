@@ -1,0 +1,54 @@
+type: edu
+custom_name: Maximum Advertisement Revenue
+files:
+  - name: logo.png
+    visible: false
+    is_binary: true
+    learner_created: false
+  - name: maximum_ad_revenue.py
+    visible: true
+    placeholders:
+      - offset: 835
+        length: 130
+        placeholder_text: "# TODO: write your code here"
+        initial_state:
+          length: 28
+          offset: 835
+        initialized_from_dependency: false
+        encrypted_possible_answer: jDPt01bW2Z2vkwCxpWAVZZfUquAuXcTG0JLJMUglgOG9Qet75NJHcKD7gcS+pu7R1x4hrCy4odWZbjONeic8VKlFO5bsUxuWR/ab8Ym0oudobkG9+ZozqO0dw7Z0vCme5TGsfwY+tAnr8cOpqBc5VQ==
+        selected: true
+        status: Solved
+    learner_created: false
+  - name: tests/maximum_ad_revenue_unit_tests.py
+    visible: true
+    placeholders:
+      - offset: 499
+        length: 23
+        placeholder_text: None
+        initial_state:
+          length: 4
+          offset: 499
+        initialized_from_dependency: false
+        encrypted_possible_answer: ANlvCZr8fbWS9wAd6qpDUMxT6ZwXvovKPWAww6Mnj7Q=
+        selected: true
+        status: Solved
+      - offset: 956
+        length: 4
+        placeholder_text: None
+        initial_state:
+          length: 4
+          offset: 937
+        initialized_from_dependency: false
+        encrypted_possible_answer: I/Bc6O9wGQRh8XIFZ04evONyEjOF2Cslhwitc24aYI1pk3/BHbpqdbVQ/lJiz7h3FVa+JgZbLEF8jFb2dlIrHA==
+        selected: false
+        status: Solved
+    learner_created: false
+  - name: tests/tests.py
+    visible: false
+    learner_created: false
+feedback_link: https://www.coursera.org/learn/algorithmic-toolbox/programming/kAiGl/programming-assignment-3-greedy-algorithms/discussions
+status: Solved
+feedback:
+  message: Congratulations!
+  time: "Wed, 11 Nov 2026 13:20:38 UTC"
+record: -1
