@@ -5,7 +5,7 @@ files:
     visible: true
     placeholders:
       - offset: 291
-        length: 166
+        length: 277
         placeholder_text: "# TODO: write your code here"
         initial_state:
           length: 28

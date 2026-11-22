@@ -12,12 +12,14 @@ def last_digit_of_fibonacci_number(n):
 
     if n <= 1:
         return n
-    previous = 0
-    current = 1
 
-    for i in range(n-1):
-        previous, current = current, previous + current
-    return current % 10
+    fibonacci_numbers = [0] * (n + 1)
+    fibonacci_numbers[0] = 0
+    fibonacci_numbers[1] = 1
+    for i in range(2, n + 1):
+        fibonacci_numbers[i] = (fibonacci_numbers[i - 2] + fibonacci_numbers[i - 1]) % 10
+
+    return fibonacci_numbers[n]
 
 
 if __name__ == '__main__':

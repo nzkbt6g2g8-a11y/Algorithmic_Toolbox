@@ -10,16 +10,17 @@ def binary_search(keys, query):
     assert all(keys[i] < keys[i + 1] for i in range(len(keys) - 1))
     assert 1 <= len(keys) <= 3 * 10 ** 4
 
-    left, right = 0, len(keys) - 1
-    while left <= right:
-        mid = (left + right) // 2
-        if keys[mid] == query:
-            return mid
-        elif keys[mid] < query:
-            left = mid + 1
+    left, right = 0, len(keys)
+    while left + 1 < right:
+        ave = (left + right) // 2
+        if keys[ave] <= query:
+            left = ave
         else:
-            right = mid - 1
-    return -1
+            right = ave
+    if keys[left] != query:
+        return -1
+    else:
+        return left
 
 
 if __name__ == '__main__':
