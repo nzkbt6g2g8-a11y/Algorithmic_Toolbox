@@ -7,7 +7,6 @@ def linear_search(keys, query):
 
 
 def binary_search(keys, query):
-    assert all(keys[i] < keys[i + 1] for i in range(len(keys) - 1))
     assert 1 <= len(keys) <= 3 * 10 ** 4
 
     left, right = 0, len(keys)
