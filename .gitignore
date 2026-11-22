@@ -1,7 +1,10 @@
-.idea/
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
 .venv/
 venv/
-__pycache__/
-**/__pycache__/
-*.py[cod]
-*.pyo
+
+# PyCharm
+.idea/
