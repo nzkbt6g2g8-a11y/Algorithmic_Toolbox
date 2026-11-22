@@ -1,0 +1,54 @@
+type: edu
+custom_name: Closest Points
+files:
+  - name: closest_points.py
+    visible: true
+    placeholders:
+      - offset: 601
+        length: 1248
+        placeholder_text: "# TODO: write your code here"
+        initial_state:
+          length: 28
+          offset: 590
+        initialized_from_dependency: false
+        encrypted_possible_answer: /JRCr7c4Uz1l5ZN8HIifyr0sPVJOpq3CeVIMqbm16pTWBhKHrr8mkUadHjE3k5nC2f2RZnUQUv29UpLole2poL65+VxrSgELkySidXv+BhfdvHcwRCwFLjB+BdTzfB/8JALnlebGVxPnOChaDvkqL5K7x8d7DzC30nxXUToOjVROzF/y72yZsckXN/bYuTF0acmBKq993/e3i2p8G2/o3mqFO/0lxFaLVEZTAXetNGDyKQLcZSgQva97JcB2cRKT2AIA0hrx81kRiaySCPY8YnsyaQpcI3QaTZstQ8vGGAQWzEU4NJiV2EOb6H9CN8wV
+        selected: true
+        status: Solved
+    learner_created: false
+  - name: tests/closest_points_unit_tests.py
+    visible: true
+    placeholders:
+      - offset: 334
+        length: 26
+        placeholder_text: None
+        initial_state:
+          length: 4
+          offset: 334
+        initialized_from_dependency: false
+        encrypted_possible_answer: sXVy366AMnAH+iTSxH7JBHHlrBloGnfcUyjmoQulBgY=
+        selected: true
+        status: Solved
+      - offset: 1132
+        length: 54
+        placeholder_text: "# TODO: add larger point sets with different distances"
+        initial_state:
+          length: 54
+          offset: 1110
+        initialized_from_dependency: false
+        encrypted_possible_answer: 2YNO2grGWmobYI0TnlLUR/Rsn5YeBymLKiSVTTFWjtjlYHIRGtitX6lAYUcZ1J8qjnrz2sPTzyCaTHPDTz1CxEYo/sQk7zagaOAeKyIgvMcRwdvPu/80IgMOicmpbO/Mvz6wgeSTWcdx2h5h4NE1r80g6/kfway5sfi4yc3GK5uumvze3Qv/+Sdx3ZbppiiRXAsmto1rszZCa9S0SStz2mocAAX0ax7A99Hb5c+LLyKcVaHjHwKtJ6Q+b7jAE13X2NNpdy0ym519AkisFQo8tZ/yWIgI6IAJK1zCVkt0wDxvrDa9VfkE6cfFE09ysCyW
+        selected: true
+        status: Solved
+    learner_created: false
+  - name: logo.png
+    visible: false
+    is_binary: true
+    learner_created: false
+  - name: tests/tests.py
+    visible: false
+    learner_created: false
+feedback_link: https://www.coursera.org/learn/algorithmic-toolbox/programming/w9YDz/programming-assignment-4-divide-and-conquer/discussions
+status: Solved
+feedback:
+  message: Congratulations!
+  time: "Thu, 12 Nov 2026 12:05:18 UTC"
+record: -1

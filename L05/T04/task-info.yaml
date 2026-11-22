@@ -1,0 +1,54 @@
+type: edu
+custom_name: Number of Inversions
+files:
+  - name: logo.png
+    visible: false
+    is_binary: true
+    learner_created: false
+  - name: number_of_inversions.py
+    visible: true
+    placeholders:
+      - offset: 274
+        length: 1063
+        placeholder_text: "# TODO: write your code here"
+        initial_state:
+          length: 28
+          offset: 274
+        initialized_from_dependency: false
+        encrypted_possible_answer: UYgLahVRDQODgm6SoVtM9/MdtFEmG0p0hOQez4PeafjN2bqQwACPZ4nHHO3PeODsGVxz2IgddUcUeBmGsOtHoBbtfTgW1nNS/hskbzMjsJDVQr4CH/zl4/j6QfFIWCu7Akxvq0Y9W0mZbXm9EMgShNaG48Xnrp3KIH2nnexT+m5l8r6Z97TT4W2ADp0u6C9N2g9S6MfG0R0IEX09kWvaCTOVlWYK1zTAEsEs2g5Qk8o=
+        selected: true
+        status: Solved
+    learner_created: false
+  - name: tests/number_of_inversions_unit_tests.py
+    visible: true
+    placeholders:
+      - offset: 339
+        length: 16
+        placeholder_text: None
+        initial_state:
+          length: 4
+          offset: 339
+        initialized_from_dependency: false
+        encrypted_possible_answer: HEre/Cqeos4cABHEtWg5BQ==
+        selected: true
+        status: Solved
+      - offset: 877
+        length: 93
+        placeholder_text: "# TODO: Check reverse-ordered array"
+        initial_state:
+          length: 35
+          offset: 865
+        initialized_from_dependency: false
+        encrypted_possible_answer: I/Bc6O9wGQRh8XIFZ04evCvD6JeWVOjWyCj1WCxEWyN1PYS0cfBquQIY41eMRFSyz3freb1WNj/RLuSM1M3efSvsMzOulyDGgXm9AnaM1nM=
+        selected: true
+        status: Solved
+    learner_created: false
+  - name: tests/tests.py
+    visible: false
+    learner_created: false
+feedback_link: https://www.coursera.org/learn/algorithmic-toolbox/programming/w9YDz/programming-assignment-4-divide-and-conquer/discussions
+status: Solved
+feedback:
+  message: Congratulations!
+  time: "Wed, 11 Nov 2026 14:17:41 UTC"
+record: -1

@@ -1,0 +1,54 @@
+type: edu
+custom_name: Binary Search
+files:
+  - name: binary_search.py
+    visible: true
+    placeholders:
+      - offset: 276
+        length: 258
+        placeholder_text: "# TODO: write your code here"
+        initial_state:
+          length: 28
+          offset: 276
+        initialized_from_dependency: false
+        encrypted_possible_answer: 80TCkM239kqX0wWEfQkm+Ji6/w5wjmXDUt6B0a+HAJ73zBnNAAztGkfKylJx1586OG32ELROfJ4KpOO9C4kndrIUzZRlFkCkfT/I8KpMe7mOib7gWqqJSdNks2z3q1qCiVPkOLdh40lTvCbOXuy7qdgZ2Xv4qry+HnJId6AIp62IEIxjfI0gZBeFvFFbM0PhY8YsFMa2bmPiCA1KB4wMFKIrabHlccZj2qXenS+2u0+MyP+bqftuggnlbNjCJAyBjWfR3zi3d+0XkQmQe566dGHE0Jxkp0QUkxpXrVQr0SC1LtblfEBDSR6PBRWYLb1VsslA7s8o3B/I4WWppaW4DZkRl96d7K9S5pr7kTuq1D8=
+        selected: true
+        status: Solved
+    learner_created: false
+  - name: tests/binary_search_unit_tests.py
+    visible: true
+    placeholders:
+      - offset: 297
+        length: 29
+        placeholder_text: None
+        initial_state:
+          length: 4
+          offset: 297
+        initialized_from_dependency: false
+        encrypted_possible_answer: ixAZ+XHCrDwAotJAEDlaqA==
+        selected: true
+        status: Solved
+      - offset: 644
+        length: 35
+        placeholder_text: None
+        initial_state:
+          length: 4
+          offset: 619
+        initialized_from_dependency: false
+        encrypted_possible_answer: nqkZyDCr+Yy1bbXAXPH7kYvafJfo/68r01JDjHUYAc8=
+        selected: true
+        status: Solved
+    learner_created: false
+  - name: logo.png
+    visible: false
+    is_binary: true
+    learner_created: false
+  - name: tests/tests.py
+    visible: false
+    learner_created: false
+feedback_link: https://www.coursera.org/learn/algorithmic-toolbox/programming/w9YDz/programming-assignment-4-divide-and-conquer/discussions
+status: Solved
+feedback:
+  message: Congratulations!
+  time: "Wed, 11 Nov 2026 14:09:43 UTC"
+record: -1

@@ -1,0 +1,44 @@
+type: edu
+custom_name: Last Digit of the Sum of Fibonacci Numbers
+files:
+  - name: last_digit_of_the_sum_of_fibonacci_numbers.py
+    visible: true
+    placeholders:
+      - offset: 458
+        length: 205
+        placeholder_text: "# TODO: write your code here"
+        initial_state:
+          length: 28
+          offset: 458
+        initialized_from_dependency: false
+        encrypted_possible_answer: jNZeG3xdIu5PK1YJLwSbi+s4HXg0AGPQU7HBQGsgkUPLuTag8MYRu0hikrhdz+ToWErPFKZ9CEz6AHecQVak6jT3FgUkiAJ1uMk7TS4mMrVYQUIMwgcgzeVB1PAG891bJvnhNLiC3ZdPnHBGRv+zV2b8218hce3Igfztx20KSQTm4aprAmLgcUW0WyHQb5pq
+        selected: true
+        status: Solved
+    learner_created: false
+  - name: tests/last_digit_of_the_sum_of_fibonacci_numbers_unit_tests.py
+    visible: true
+    placeholders:
+      - offset: 569
+        length: 11
+        placeholder_text: None
+        initial_state:
+          length: 4
+          offset: 569
+        initialized_from_dependency: false
+        encrypted_possible_answer: E5Wz4fiwM++zl3mEioi+7g==
+        selected: true
+        status: Solved
+    learner_created: false
+  - name: logo.png
+    visible: false
+    is_binary: true
+    learner_created: false
+  - name: tests/tests.py
+    visible: false
+    learner_created: false
+feedback_link: https://www.coursera.org/learn/algorithmic-toolbox/programming/b66y2/programming-assignment-2-algorithmic-warm-up/discussions
+status: Solved
+feedback:
+  message: Congratulations!
+  time: "Mon, 26 Oct 2026 13:06:38 UTC"
+record: -1

@@ -1,0 +1,24 @@
+type: marketplace
+title: Algorithmic Toolbox
+language: English
+summary: "Learn algorithms through solving programming challenges in the PyCharm IDE!\
+  \ This professional IDE will help you to format and structure your code, as well\
+  \ as test and debug it. \n\nThis course powers our popular <a href=\"https://www.coursera.org/specializations/data-structures-algorithms\"\
+  >Data Structures and Algorithms specialization on Coursera</a>. We encourage you\
+  \ to sign up for a session and learn this material while interacting with thousands\
+  \ of other talented students from around the world."
+programming_language: Python
+environment: unittest
+content:
+  - L01
+  - L02
+  - L03
+  - L04
+  - L05
+  - L06
+mode: Study
+vendor:
+  name: Alexander Kulikov
+  url: https://plugins.jetbrains.com/vendor/d9d63205-2814-4bdc-b9a0-aca0463ae382
+feedback_link: https://plugins.jetbrains.com/plugin/32069-algorithmic-toolbox/reviews
+yaml_version: 6

@@ -1,0 +1,44 @@
+type: edu
+custom_name: Last Digit of Fibonacci Number
+files:
+  - name: last_digit_of_fibonacci_number.py
+    visible: true
+    placeholders:
+      - offset: 291
+        length: 166
+        placeholder_text: "# TODO: write your code here"
+        initial_state:
+          length: 28
+          offset: 291
+        initialized_from_dependency: false
+        encrypted_possible_answer: GLUwx4qZZ3JEXa4KEDyliZI4ZkIEDpanbCKOrK9O0RPls3LTQhO6jUzgiKiU0N+F+jdP61lRdC+IWM4dBZ8JrY6kYLUhs97Q2RD/HWlX9bosMa7v9rAuvyuppu/sceUUvaGSnPvVNuOpCZKjrakO6fWjrYryAsJ3FcV35xnhTH8NQo/vDSsXsZ/w1OCPctyVoVQW5nXIBvMGRPKbWqfprLOTNbqzJdxwW3uf5AKMWjhDKgWqh++3O1XwBKMTq3f0TNioTDkEwGWjoLorwnqVKvueTn/6AqdA4Aubtf1ErHZJBntIIYpd2ZPxEUS5Z80dwzrbqIsHcqiBE1A67bjxPwvB6s0TyO+xtbwulbnEvyI/6HQ/WayrqvMNFbFnMeUo
+        selected: true
+        status: Solved
+    learner_created: false
+  - name: tests/last_digit_of_fibonacci_number_unit_tests.py
+    visible: true
+    placeholders:
+      - offset: 522
+        length: 12
+        placeholder_text: None
+        initial_state:
+          length: 4
+          offset: 522
+        initialized_from_dependency: false
+        encrypted_possible_answer: E5Wz4fiwM++zl3mEioi+7g==
+        selected: false
+        status: Solved
+    learner_created: false
+  - name: logo.png
+    visible: false
+    is_binary: true
+    learner_created: false
+  - name: tests/tests.py
+    visible: false
+    learner_created: false
+feedback_link: https://www.coursera.org/learn/algorithmic-toolbox/programming/b66y2/programming-assignment-2-algorithmic-warm-up/discussions
+status: Solved
+feedback:
+  message: Congratulations!
+  time: "Mon, 26 Oct 2026 11:40:57 UTC"
+record: -1
