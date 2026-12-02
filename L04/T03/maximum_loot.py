@@ -8,24 +8,21 @@ def maximum_loot_value(capacity, weights, prices):
     assert all(0 < w <= 2 * 10 ** 6 for w in weights)
     assert all(0 <= p <= 2 * 10 ** 6 for p in prices)
 
-    items = sorted(
-        zip(weights, prices),
-        key=lambda x: x[1] / x[0],
-        reverse=True
-    )
-
-    total_value = 0.0
-    remaining = capacity
-
-    for weight, price in items:
-        if remaining == 0:
+    value = 0.
+    while capacity > 0:
+        ind = -1
+        for i in range(len(weights)):
+            if weights[i] > 0:
+                if ind == -1 or prices[i] / weights[i] > prices[ind] / weights[ind]:
+                    ind = i
+        if ind == -1:
             break
+        a = min(weights[ind], capacity)
+        value += prices[ind] / weights[ind] * a
+        capacity -= a
+        weights[ind] -= a
 
-        take = min(weight, remaining)
-        total_value += take * (price / weight)
-        remaining -= take
-
-    return total_value
+    return value
 
 
 if __name__ == "__main__":

@@ -11,15 +11,16 @@ def change_naive(money):
 
 
 def change(money):
-    dp = [0] + [float('inf')] * money
+    t = [0] * (money + 1)
     coins = [1, 3, 4]
 
-    for x in range(1, money + 1):
-        for c in coins:
-            if x >= c:
-                dp[x] = min(dp[x], dp[x - c] + 1)
+    for i in range(1, money + 1):
+        t[i] = t[i - 1] + 1
+        for c in coins[1:]:
+            if i >= c:
+                t[i] = min(t[i], t[i - c] + 1)
 
-    return dp[money]
+    return t[money]
 
 
 if __name__ == '__main__':

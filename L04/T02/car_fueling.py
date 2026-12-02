@@ -4,24 +4,16 @@ def compute_min_number_of_refills(d, m, stops):
     assert 1 <= len(stops) <= 300
     assert 0 < stops[0] and all(stops[i] < stops[i + 1] for i in range(len(stops) - 1)) and stops[-1] < d
 
-    points = [0] + stops + [d]
-    n = len(points) - 1
-    num_refills = 0
-    current_pos = 0
-
-    while current_pos < n:
-        last_pos = current_pos
-
-        while (current_pos < n and
-               points[current_pos + 1] - points[last_pos] <= m):
-            current_pos += 1
-
-
-        if current_pos == last_pos:
+    n = len(stops)
+    stops = [0] + stops + [d]
+    num_refills, cur_refill = 0, 0
+    while cur_refill <= n:
+        last_refill = cur_refill
+        while cur_refill <= n and stops[cur_refill + 1] - stops[last_refill] <= m:
+            cur_refill += 1
+        if cur_refill == last_refill:
             return -1
-
-
-        if current_pos < n:
+        if cur_refill <= n:
             num_refills += 1
 
     return num_refills
