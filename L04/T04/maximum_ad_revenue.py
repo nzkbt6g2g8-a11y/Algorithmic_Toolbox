@@ -21,9 +21,9 @@ def max_dot_product(first_sequence, second_sequence):
     assert all(0 <= f <= 10 ** 5 for f in first_sequence)
     assert all(0 <= s <= 10 ** 5 for s in second_sequence)
 
-    a = sorted(first_sequence, reverse=True)
-    b = sorted(second_sequence, reverse=True)
-    return sum(x * y for x, y in zip(a, b))
+    a = sorted(first_sequence)
+    b = sorted(second_sequence)
+    return sum(a[i] * b[i] for i in range(len(a)))
 
 
 if __name__ == '__main__':
